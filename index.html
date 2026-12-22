@@ -708,7 +708,8 @@ svg.leaflet-image-layer.leaflet-interactive path {
     box-shadow: 0 8px 24px rgba(0,0,0,.35); pointer-events: none;
   }
   #legend .title { font-size: 15px; font-weight: 800; letter-spacing: -.02em; line-height: 1.2; }
-  #legend .sub { font-size: 11px; color: #94a3b8; margin-top: 2px; }
+  #legend .title .count { font-size: 12px; font-weight: 700; color: #cbd5e1; margin-left: 2px; }
+  #legend .source { font-size: 11px; color: #cbd5e1; margin-top: 2px; }
   #legend .row { display: flex; gap: 10px; margin-top: 8px; font-size: 12px; font-weight: 600; }
   #legend .item { display: inline-flex; align-items: center; gap: 5px; }
   .dot { width: 12px; height: 12px; border-radius: 50%; border: 2px solid #fff; flex: none; }
@@ -828,8 +829,8 @@ svg.leaflet-image-layer.leaflet-interactive path {
   <div id="map-wrap">
     <div id="map" aria-label="탑정호 위성지도"></div>
     <div id="legend">
-      <div class="title">탑정호 배스포인트</div>
-      <div class="sub">포인트 15개</div>
+      <div class="title">탑정호 배스포인트 <span class="count">15개</span></div>
+      <div class="source">출처 : 대동배스지도</div>
       <div class="row">
         <span class="item"><span class="dot point"></span>포인트</span>
         <span class="item"><span class="dot slope"></span>슬로프</span>
